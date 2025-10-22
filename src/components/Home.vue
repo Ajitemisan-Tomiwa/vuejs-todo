@@ -2,7 +2,7 @@
   <main>
     <div class="Header">
       <header>
-        <h1 class="welcome">Welcome to Friday's Todo App</h1>
+        <h1 class="welcome">Welcome to Tomiwa's Todo App</h1>
         <p class="plan">....Plan it, Track it, Do it</p>
       </header>
 
